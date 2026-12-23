@@ -7,7 +7,7 @@ excerpt: 'We estimate region-specific selective advantages of the Omicron varian
 date: 2022-12-13
 venue: 'Virus Evolution'
 paperurl: 'https://doi.org/10.1093/ve/veac089'
-citation: 'van Dorp CH. et al (2022). &quot;Global estimates of the fitness advantage of SARS-CoV-2 variant Omicron.&quot; <i>Virus Evolution</i>. 8(2): veac089.'
+citation: 'van Dorp CH et al (2022). &quot;Global estimates of the fitness advantage of SARS-CoV-2 variant Omicron.&quot; <i>Virus Evolution</i>. 8(2): veac089.'
 ---
 
 Using the renewal equation with a time-varying, variant-specific reproduction number, we estimated the selective 

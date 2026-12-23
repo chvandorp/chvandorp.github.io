@@ -7,7 +7,7 @@ excerpt: 'We derive a probability distribution for the time to SIV rebound after
 date: 2020-10-01
 venue: 'PLOS Computational Biology'
 paperurl: 'https://doi.org/10.1371/journal.pcbi.1008241'
-citation: 'van Dorp, CH. et al (2020). &quot;Models of SIV rebound after treatment interruption that involve multiple reactivation events.&quot; <i>PLOS Computational Biology</i>. 16(10): e1008241.'
+citation: 'van Dorp, CH et al (2020). &quot;Models of SIV rebound after treatment interruption that involve multiple reactivation events.&quot; <i>PLOS Computational Biology</i>. 16(10): e1008241.'
 ---
 
 The latent reservoir is thought to be one of the main obstacles to an HIV cure. When antiretroviral treatment (ART) is interrupted, cells in this reservoir can reactivate, and produce virions that reignite the infection.

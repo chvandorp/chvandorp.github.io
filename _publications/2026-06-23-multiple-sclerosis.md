@@ -7,7 +7,7 @@ excerpt: 'We profile 1,075 transcriptomes from 167 patients with multiple sclero
 date: 2026-06-23
 venue: 'Cell Reports'
 paperurl: 'https://doi.org/10.1016/j.celrep.2026.117417'
-citation: 'Roostaei, T. et al (2026). &quot;Cell-type- and state-resolved transcriptomics uncovers distinct T cell and monocyte dysregulation in multiple sclerosis.&quot; <i>Cell Reports</i>.'
+citation: 'Roostaei, T et al (2026). &quot;Cell-type- and state-resolved transcriptomics uncovers distinct T cell and monocyte dysregulation in multiple sclerosis.&quot; <i>Cell Reports</i>.'
 ---
 
 Multiple sclerosis (MS) is a complex immune-mediated disorder involving multiple cell types and genes. Hence, understanding MS calls for cell-type-specific molecular studies to identify dysregulated pathways. In this study, we profile 1,075 transcriptomes from 167 patients with MS and 42 healthy controls across six peripheral immune cell type and states. MS-associated transcriptional differences show up more clearly in unstimulated immune cells than in vitro-stimulated counterparts. We identify co-expressed gene modules including regulators such as ZBTB16, across both T cells and monocytes. The top T cell module is enriched for MS susceptibility genes and affects proliferation. 

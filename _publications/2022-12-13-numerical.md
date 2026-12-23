@@ -7,7 +7,7 @@ excerpt: 'Integration schemes for delay-differential equations, and a relaxation
 date: 2022-12-13
 venue: 'IMA Journal of Applied Mathematics'
 paperurl: 'https://doi.org/10.1093/imamat/hxac027'
-citation: 'Cassidy T. et al (2022). &quot;Numerical methods and hypoexponential approximations for gamma distributed delay differential equations.&quot; <i>IMA Journal of Applied Mathematics</i>. 87(6): 1043–1089.'
+citation: 'Cassidy T et al (2022). &quot;Numerical methods and hypoexponential approximations for gamma distributed delay differential equations.&quot; <i>IMA Journal of Applied Mathematics</i>. 87(6): 1043–1089.'
 ---
 
 A Gamma distributed delay differential equation can be written as
