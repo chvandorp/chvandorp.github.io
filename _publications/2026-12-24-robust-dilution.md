@@ -3,10 +3,10 @@ title: "Robust interpretation of dye-dilution assays for assessing cell prolifer
 collection: publications
 category: preprints
 permalink: /publication/2026-12-24-robust-dilution
-excerpt: 'We use mixture modeling and the delta method to infer cell division parameters  from CFSE and CTV datasets.'
-date: 2026-12-24    
+excerpt: 'We use mixture modeling and the delta method to infer cell division parameters from CFSE and CTV datasets.'
+date: 2026-12-24
 venue: 'BioRxiv'
-paperurl: 'https://doi.org/XXX'
+paperurl: 'https://doi.org/10.64898/2026.12.22.773668'
 citation: 'van Dorp, CH et al (2026). &quot;Robust interpretation of dye-dilution assays for assessing cell proliferation.&quot; <i>BioRxiv</i>.'
 ---
 
